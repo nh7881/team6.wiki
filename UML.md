@@ -1,1 +1,1 @@
-![uml image](C:\Users\skh\Desktop\uml.jpg)
+![uml image](C:\Users\skh\Desktop\uml.png)
